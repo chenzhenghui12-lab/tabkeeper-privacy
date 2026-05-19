@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TabKeeper - 隐私政策</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      color: #333;
+      line-height: 1.6;
+    }
+    h1 {
+      color: #2563eb;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 15px;
+    }
+    h2 {
+      color: #1e293b;
+      margin-top: 30px;
+    }
+    p {
+      margin: 15px 0;
+    }
+    .highlight {
+      background: #f8fafc;
+      padding: 15px;
+      border-radius: 8px;
+      border-left: 4px solid #2563eb;
+    }
+  </style>
+</head>
+<body>
+  <h1>TabKeeper 隐私政策</h1>
+  
+  <p>生效日期：2024年5月19日</p>
+  
+  <h2>1. 数据收集</h2>
+  <p>TabKeeper 仅收集实现会话管理功能所必需的最小化数据，包括：</p>
+  <ul>
+    <li>浏览器标签页的 URL 地址</li>
+    <li>浏览器标签页的标题</li>
+    <li>标签页的固定状态</li>
+    <li>标签页的静音状态</li>
+    <li>窗口的焦点状态</li>
+  </ul>
+  
+  <h2>2. 数据存储</h2>
+  <p>所有收集的数据仅存储在用户的本地浏览器中，使用 Chrome 浏览器的 <code>chrome.storage.local</code> API。</p>
+  
+  <div class="highlight">
+    <strong>重要说明：</strong>TabKeeper 不会将任何用户数据上传到远程服务器，所有数据完全保存在用户自己的设备上。
+  </div>
+  
+  <h2>3. 数据使用</h2>
+  <p>收集的数据仅用于以下目的：</p>
+  <ul>
+    <li>保存浏览器会话，以便用户可以随时恢复</li>
+    <li>显示会话信息，帮助用户识别不同的会话</li>
+    <li>在用户恢复会话时重新打开相应的标签页</li>
+  </ul>
+  
+  <h2>4. 数据共享</h2>
+  <p>TabKeeper 不会向任何第三方分享、出售或传输用户数据。所有数据完全由用户控制。</p>
+  
+  <h2>5. 数据删除</h2>
+  <p>用户可以通过以下方式删除所有数据：</p>
+  <ul>
+    <li>卸载 TabKeeper 扩展程序</li>
+    <li>在浏览器设置中清除本地存储数据</li>
+    <li>通过扩展界面删除特定会话</li>
+  </ul>
+  
+  <h2>6. 权限说明</h2>
+  <p>TabKeeper 请求以下浏览器权限：</p>
+  <ul>
+    <li><strong>tabs</strong>：获取标签页信息</li>
+    <li><strong>windows</strong>：获取窗口信息</li>
+    <li><strong>storage</strong>：存储会话数据</li>
+    <li><strong>alarms</strong>：实现自动保存功能</li>
+    <li><strong>notifications</strong>：显示保存通知</li>
+  </ul>
+  
+  <h2>7. 联系我们</h2>
+  <p>如果您对本隐私政策有任何疑问，请通过 GitHub 仓库联系我们。</p>
+</body>
+</html>
